@@ -15,7 +15,7 @@ This course introduces the practical applications of neural networks and deep le
 - 1.4 Brief review of calculus and linear algebra  
 
 ## Week 3 & 4: Basics of Neural Networks and Deep Learning
-- 2.1 Understanding neurons and the architecture of neural networks  
+- [2.1 Understanding neurons and the architecture of neural networks](2.1-Understanding-Neurons-and-the-Architecture-of-Neural-Networks)
 - 2.2 Activation functions, cost functions, backpropagation  
 - 2.3 Introduction to Deep Learning  
 - 2.4 Feedforward Neural Networks (FNN) and understanding epochs, batch size, iterations  
